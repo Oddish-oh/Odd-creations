@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<!-- saved from url=(0021)https://hurr-durr/ -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+		
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<meta name="darkreader-lock">
+
+		
+		<meta name="Keywords" content="hurr-durr, hurr durr meme, hurr durr song, hurr, durr, hurrdurr, dog, meme, hurr-durr.cc, hurr-durr.com, hurr durr, hurr durr dog">
+		<meta name="Description" content="HURRrrRRrrr-DuUUUUUUUuUuUURRRRR">
+		
+		<meta property="og:type" content="website">
+		<meta property="og:title" content="HURR-DURR (dot cc)">
+		<meta property="og:description" content="HURRrrRRrrr-DuUUUUUUUuUuUURRRRR">
+		<meta property="og:url" content="https://hurr-durr.cc/">
+		<meta property="og:image" content="http://hurr-durr.cc/images/dog.png">
+		<meta property="og:image:secure_url" content="https://hurr-durr.cc/images/dog.png">
+		<meta property="og:image:width" content="256">
+		<meta property="og:image:height" content="256">
+		<meta property="og:image:alt" content="HURR-DURR">
+
+		<title>HURR-DURR</title>
+
+		
+		
+
+		
+	<style>
+
+body {
+	font-family: '', sans-serif;
+	margin:	0;
+}
+
+@media (prefers-color-scheme: dark) {
+	body.adaptive {
+		background-color: rgb(23, 24, 27);
+	}
+	
+	.contact.adaptive {
+		color: white;
+	}
+
+	.adaptive .link {
+		color: rgb(43, 124, 252);
+	}
+	
+	.adaptive .link:visited {
+		color: rgb(207, 133, 229);
+	}
+	
+	.adaptive .link:hover {
+		color: rgb(255, 55, 95);
+	}
+}
+
+.controls {
+	display: flex;
+	flex-direction: row;
+
+	gap: 7px;
+	padding: 7px;
+
+	float: right;
+}
+
+.links {
+	-webkit-user-select: none;
+	user-select: none;
+
+	opacity: 0.85;
+}
+
+.popup {
+	-webkit-user-select: none;
+	user-select: none;
+}
+
+.popup:hover {
+	-webkit-transform: scale(1.05);
+	transform: scale(1.05);
+}
+
+.link:hover {
+	font-weight: bold;
+}
+
+.container {
+	position: absolute;
+
+	width: 100%;
+	height: 100%;
+
+	z-index: -69;
+
+	display: flex;
+	flex-direction: column;
+}
+
+.hurr-container {
+	display: flex;
+	flex-direction: row;
+
+	align-items: flex-start;
+	justify-content: flex-start;
+}
+
+.durr-container {
+	display: flex;
+	flex-direction: row;
+	flex-wrap: wrap;
+
+	justify-content: center;
+	align-items: flex-end;
+
+	text-align: center;
+}
+
+.caption {
+	font-family: "Comic Sans MS", sans-serif;
+
+	-webkit-user-select: none;
+	user-select: none;
+}
+
+.stretch {
+	display: inline-block;
+
+	margin: 0;
+	padding: 10px 20px;
+
+	transform: scaleY(62%);
+}
+
+.stretch > .word {
+	font-size: 36px;
+	letter-spacing: 2px;
+}
+
+.stretch > .symbol {
+	font-size: 76px;
+	letter-spacing: 2px;
+
+	margin-left: -6px;
+}
+
+@keyframes hurr {
+	from, to {
+		visibility: hidden;
+	}
+
+	50% {
+		visibility: visible;
+	}
+}
+
+@keyframes durr {
+	from, to {
+		visibility: visible;
+	}
+
+	50% {
+		visibility: hidden;
+	}
+}
+
+.hurr {
+	color: #0033FF;
+	animation: hurr step-end 1s infinite;
+
+	transform-origin: top;
+}
+
+.durr {
+	color: #FF3300;
+	animation: durr step-end 1s infinite;
+
+	transform-origin: bottom;
+}
+
+@keyframes flasher {
+	from, to {
+		color: #FAC80A;
+	}
+
+	33% {
+		color: #04C80A;
+	}
+
+	67% {
+		color: #F7240C;
+	}
+}
+
+.hurr-durr {
+	display: inline-block;
+
+	animation: flasher step-end 200ms infinite;
+
+	/*
+		The original GIF is 496px wide;
+		A Comic Sans MS caption with 72px font size is 496x63
+
+		The Original GIF is 39px tall;
+		39 / 63 * 100 = 61.9%
+	 */
+	font-size: 72px;
+	letter-spacing: 4px;
+	transform: scaleY(62%);
+	transform-origin: bottom;
+
+	/*
+		Is this a lucky coincidence?
+		The original gif has 37px horizontal padding and 13px vertical padding.
+	*/
+	padding: 13px 37px;
+}
+
+.video {
+	width: 452px;
+	height: 340px;
+}
+
+@media only screen and (max-width: 639px) {
+	.stretch > .word {
+		font-size: 27px;
+	}
+
+	.stretch > .symbol {
+		font-size: 57px;
+	}
+
+	.hurr-durr {
+		font-size: 48px;
+		padding: 0;
+	}
+}
+
+@media only screen and (max-width: 452px) {
+	.stretch > .word {
+		font-size: 18px;
+	}
+
+	.stretch > .symbol {
+		font-size: 38px;
+	}
+
+	.hurr-durr {
+		font-size: 32px;
+		padding: 0;
+	}
+	
+	.video {
+		width: 100%;
+		height: auto;
+	}
+}
+
+.contact {
+	position: fixed;
+
+	bottom: 0;
+	right: 0;
+
+	padding: 7px;
+	opacity: 0.25;
+
+	text-align: right;
+
+	-webkit-user-select: none;
+	user-select: none;
+
+	-webkit-transition: 0.3s ease;
+	transition: 0.3s ease;
+}
+
+.contact:hover {
+	opacity: 0.85;
+}
+
+/* Helper classes. */
+.small {
+	font-size: 10px;
+	line-height: 0;
+}
+
+.shadowy {
+	text-shadow: 1px 1px 2px white;
+}
+
+.clicky {
+	cursor: pointer;
+}
+
+.hidden {
+	display: none;
+} .container{z-index:0}.actions{position:fixed;right:12px;top:12px;z-index:10}button{padding:8px;margin:3px}video{max-width:100%;object-fit:contain}</style><style id="fit-all-windows">
+html,body{width:100%;height:100%;overflow:hidden}
+.container{position:fixed;inset:0;width:100%;height:100%;box-sizing:border-box;padding:8px;display:flex;flex-direction:column;align-items:center;overflow:hidden}
+.hurr-container{width:100%;flex:0 0 auto;justify-content:flex-start}
+.durr-container{width:100%;flex:1;min-height:0;display:flex;flex-direction:column;flex-wrap:nowrap;align-items:center;justify-content:center}
+.stretch{padding:0 8px;flex:0 0 auto;line-height:1}
+.stretch>.word{font-size:clamp(18px,5vw,36px)}
+.stretch>.symbol{font-size:clamp(32px,9vw,60px)}
+.video{display:block;flex:1 1 0;min-height:0;width:min(452px,100%);height:auto;max-height:340px;object-fit:contain}
+.hurr-durr{flex:0 0 auto;white-space:nowrap;font-size:clamp(22px,9vw,64px);line-height:1;padding:6px 0}
+</style></head>
+	
+	<body class="adaptive">
+		
+
+		<main class="container clicky" id="roll">
+			<div class="hurr-container">
+				<p class="caption stretch hurr">
+					<span class="word">HURR</span>
+					<span class="symbol">?</span>
+				</p>
+			</div>
+			<div class="durr-container">
+				<p class="caption stretch durr">
+					<span class="word">DURR</span>
+					<span class="symbol">!</span>
+				</p>
+
+				<video src="https://hurr-durr.cc/media/hurr.mp4" id="hurr-video" class="video" disablepictureinpicture="" autoplay="" loop=""></video>
+				<span class="caption hurr-durr">HURR - DURR</span>
+			</div>
+		</main>
+
+		
+
+		
+		
+	
+
+
+<script>
+(()=>{
+const child=location.hash.startsWith('#popup'),video=document.querySelector('video');
+video.muted=false;
+video.autoplay=true;
+video.loop=true;
+video.playsInline=true;
+video.play().catch(()=>{});
+video.addEventListener('loadeddata',()=>video.play().catch(()=>{}),{once:true});
+document.addEventListener('click',()=>{video.muted=false;video.play().catch(()=>{});},{once:true});
+const MAX_WINDOWS=Number.POSITIVE_INFINITY;
+let windows=[],spawnTimer=null,motionTimer=null,opened=0,started=false;
+function halt(){
+ clearInterval(spawnTimer);clearInterval(motionTimer);video.pause();
+ windows.forEach(w=>{if(!w.closed)w.close()});windows=[];
+ if(child)window.close();
+}
+if(child){
+ let x=window.screenX,y=window.screenY,vx=270,vy=210,last=performance.now();
+ function moveSlowly(){
+  const now=performance.now(),dt=Math.min((now-last)/1000,0.1);last=now;
+  const left=screen.availLeft||0,top=screen.availTop||0;
+  const right=left+Math.max(0,screen.availWidth-window.outerWidth);
+  const bottom=top+Math.max(0,screen.availHeight-window.outerHeight);
+  x+=vx*dt;y+=vy*dt;
+  if(x>=right){x=right;vx=-Math.abs(vx);}if(x<=left){x=left;vx=Math.abs(vx);}
+  if(y>=bottom){y=bottom;vy=-Math.abs(vy);}if(y<=top){y=top;vy=Math.abs(vy);}
+  try{window.moveTo(Math.round(x),Math.round(y));}catch{}
+ }
+ motionTimer=setInterval(moveSlowly,33);
+}else{
+ function openPanel(){
+  if(opened>=MAX_WINDOWS)return false;
+  const width=520,height=500;
+  const left=screen.availLeft||0,top=screen.availTop||0;
+  const w=window.open(location.href.split('#')[0]+'#popup-'+opened,'_blank',`popup=yes,width=${width},height=${height},left=${left},top=${top}`);
+  if(!w)return false;
+  windows.push(w);opened++;return opened<MAX_WINDOWS;
+ }
+ function startWindows(){
+  if(started)return;started=true;
+  video.muted=false;video.play().catch(()=>{});
+  if(openPanel())spawnTimer=setInterval(()=>{
+   if(!openPanel()){clearInterval(spawnTimer);spawnTimer=null;}
+  },500);
+ }
+ startWindows();
+}
+document.addEventListener('keydown',e=>{if(e.key==='Escape')halt()});
+window.addEventListener('pagehide',()=>{
+ clearInterval(spawnTimer);clearInterval(motionTimer);video.pause();
+});
+})();
+</script></body></html>
